@@ -6,7 +6,6 @@
 [![Dataset: Zenodo](https://img.shields.io/badge/Dataset-Zenodo-1682D4?style=flat&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.22737610)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat)](LICENSE)
-
 ![Model Architecture](./demo/public/figures/finalICASSPgood_qual.png)
 Official implementation and evaluation resources for **End-to-End Historical Music Restoration in Latent Space**.
 
