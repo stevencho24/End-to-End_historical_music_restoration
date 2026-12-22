@@ -1,7 +1,8 @@
 # End-to-End Historical Music Restoration in Latent Space
 
 [![Demo](https://img.shields.io/badge/Demo-2ea44f?style=flat&logo=vercel&logoColor=white)](https://full-mix-historical-music-restorati.vercel.app/)
-![arXiv: TBD](https://img.shields.io/badge/arXiv-TBD-b31b1b?style=flat&logo=arxiv&logoColor=white)
+[![arXiv: 2610.00607](https://img.shields.io/badge/arXiv-2610.00607-b31b1b?style=flat&logo=arxiv&logoColor=white)](https://arxiv.org/abs/2610.00607)
+[![Official Repository](https://img.shields.io/badge/Sony_Research-Official_Repository-181717?style=flat&logo=github&logoColor=white)](https://github.com/SonyResearch/historical_music_restoration)
 [![Dataset: Zenodo](https://img.shields.io/badge/Dataset-Zenodo-1682D4?style=flat&logo=zenodo&logoColor=white)](https://doi.org/10.5281/zenodo.22737610)
 [![Python 3.11+](https://img.shields.io/badge/Python-3.11%2B-3776AB?style=flat&logo=python&logoColor=white)](https://www.python.org/downloads/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=flat)](LICENSE)
@@ -13,6 +14,22 @@ This repository studies historical music restoration as conditional flow matchin
 > **Release status:** implementation, current paper PDF, interactive demo,
 > aggregate subjective results, published test set, and SAMECFM-40M checkpoint
 > are included. The arXiv identifier is forthcoming.
+
+The official research release is available at [Sony Research](https://github.com/SonyResearch/historical_music_restoration).
+
+## My Contributions
+
+As the first author and primary researcher and engineer, I led the project from initial research conception through implementation, experimentation, and publication. My contributions encompassed the complete research and development lifecycle, including:
+
+- **Research and methodology:** Problem formulation, literature review, experimental design, and restoration framework development.
+- **Data engineering:** Training corpus preparation, historical audio benchmark curation, and synthetic degradation pipeline design and implementation.
+- **Model development:** Neural audio codec integration, Transformer-based restoration architectures, and conditional flow matching implementation.
+- **Training and optimization:** Training infrastructure, hyperparameter experimentation, model optimization, and ablation studies.
+- **Evaluation:** Objective and subjective evaluation methodology, perceptual quality assessment, and statistical analysis.
+- **Software engineering:** End-to-end codebase development, inference pipelines, reproducibility tooling, and interactive audio demonstrations.
+- **Publication:** Manuscript preparation, visualization, and public research release.
+
+This work was conducted under the research supervision of Sony AI and ETH Zürich.
 
 ## 🚀 Quickstart: restore one file
 
